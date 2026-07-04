@@ -1,0 +1,581 @@
+html,
+body{
+    height:100v;
+}
+
+body{
+    
+    font-family:'Segoe UI',sans-serif;
+    background:#f8f9fa;
+}
+
+main{
+    flex:1;
+}
+
+.section-title{
+    font-weight:bold;
+    text-align:center;
+    margin-bottom:50px;
+    position:relative;
+}
+
+.section-title::after{
+    content:"";
+    width:70px;
+    height:3px;
+    background:#4fb3d9;
+    display:block;
+    margin:12px auto;
+}
+
+.topbar {
+  width: 100%;
+  height: 50px;
+  background-color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.topbar h1 {
+  font-size: 18px;
+}
+hr.divider2 {
+  height: 0.2rem;
+  max-width: 3.25rem;
+  margin: 1.5rem auto;
+  background-color: lightblue;
+  opacity: 1;
+}
+hr.divider {
+  height: 0.2rem;
+  max-width: 3.25rem;
+  background-color: lightblue;
+  opacity: 1;
+}
+.kotak {
+  border: 1px solid rgba(0, 0, 0);
+}
+
+.daftar {
+  padding-left: 1rem;
+  font-size: 12px;
+}
+
+.hero{
+
+  padding:100px 0;
+  
+  background:white;
+  
+  }
+  
+  .hero h1{
+  
+  font-size:48px;
+  
+  font-weight:700;
+  
+  }
+  
+  .hero p{
+  
+  margin:25px 0;
+  
+  font-size:18px;
+  
+  color:#666;
+  
+  }
+  
+  .service-card{
+
+    transition:.3s;
+    
+    border:none;
+    
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    
+    }
+    
+    .service-card:hover{
+    
+    transform:translateY(-10px);
+    
+    }
+  
+  .market-card{
+      width:55px;
+      height:55px;
+      background:#fff;
+      border-radius:10px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      transition:.3s;
+  }
+  
+  .market-card img{
+      width:32px;
+  }
+  
+  .market-card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 8px 20px rgba(0,0,0,.3);
+  }
+  
+  .social a{
+      width:40px;
+      height:40px;
+      display:inline-flex;
+      justify-content:center;
+      align-items:center;
+      background:#2b2d36;
+      color:white;
+      border-radius:50%;
+      margin-right:8px;
+      text-decoration:none;
+      transition:.3s;
+  }
+  
+  .social a:hover{
+      background:#0dcaf0;
+      color:#fff;
+  }
+
+  <!--Produk-->
+
+  .product-card{
+
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+
+    transition:.3s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.product-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.product-card img{
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.product-card h5{
+
+    font-weight:600;
+
+}
+
+.product-card .btn{
+
+    border-radius:10px;
+
+}
+
+<!--Detail Produk-->
+/*.product-card{
+  border:none;
+  border-radius:15px;
+  overflow:hidden;
+  transition:.3s;
+  box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.product-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 12px 25px rgba(0,0,0,.15);
+}
+
+.product-card img{
+  height:220px;
+  object-fit:cover;
+}
+
+table th{
+  background:#f8f9fa;
+}
+
+.badge{
+  font-size:14px;
+}
+
+.btn{
+  border-radius:10px;
+}
+*/
+/* ==========================================
+   DETAIL PRODUK
+========================================== */
+
+/* Foto Produk */
+.product-image{
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+.product-image img{
+  width:100%;
+  transition:.4s ease;
+}
+
+.product-image:hover img{
+  transform:scale(1.03);
+}
+
+/* Badge */
+.product-badge{
+  font-size:14px;
+  padding:8px 15px;
+  border-radius:30px;
+}
+
+/* Judul Produk */
+.product-title{
+  font-size:2rem;
+  font-weight:700;
+  line-height:1.4;
+  color:#212529;
+}
+
+/* Rating */
+.product-rating{
+  font-size:20px;
+  color:#ffc107;
+}
+
+/* Harga */
+.product-price{
+  font-size:2rem;
+  font-weight:700;
+  color:#0d6efd;
+}
+
+/* Deskripsi Singkat */
+.product-short-desc{
+  color:#6c757d;
+  line-height:1.8;
+}
+
+/* Tombol */
+.product-detail .btn{
+  border-radius:10px;
+  padding:10px 22px;
+  font-weight:600;
+  transition:.3s;
+}
+
+.product-detail .btn:hover{
+  transform:translateY(-2px);
+}
+
+/* Judul Section */
+.product-detail section h3{
+  font-size:28px;
+  font-weight:700;
+  margin-bottom:25px;
+  color:#212529;
+  position:relative;
+}
+
+.product-detail section h3::after{
+  content:"";
+  width:60px;
+  height:4px;
+  background:#0dcaf0;
+  border-radius:50px;
+  display:block;
+  margin-top:10px;
+}
+
+/* Card isi section */
+.content-box{
+  background:#fff;
+  border-radius:15px;
+  padding:35px;
+  box-shadow:0 5px 18px rgba(0,0,0,.08);
+}
+
+/* Paragraf */
+.product-detail p{
+  line-height:1.9;
+  color:#555;
+}
+
+/* List */
+.product-detail ul,
+.product-detail ol{
+  padding-left:20px;
+}
+
+.product-detail li{
+  margin-bottom:12px;
+  line-height:1.8;
+}
+
+/* Tabel Spesifikasi */
+.spec-table{
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.spec-table th{
+  width:35%;
+  background:#f8f9fa;
+  font-weight:600;
+}
+
+.spec-table td{
+  background:#fff;
+}
+
+/* Breadcrumb */
+.product-detail .breadcrumb{
+  background:#f8f9fa;
+  padding:12px 18px;
+  border-radius:10px;
+}
+
+/* Card Produk */
+.product-card{
+  border:none;
+  border-radius:15px;
+  overflow:hidden;
+  transition:.3s;
+  box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.product-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 12px 25px rgba(0,0,0,.15);
+}
+
+.product-card img{
+  height:220px;
+  width:100%;
+  object-fit:cover;
+  transition:.4s;
+}
+
+.product-card:hover img{
+  transform:scale(1.05);
+}
+
+.product-card .card-body{
+  padding:20px;
+}
+
+.product-card h5{
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+.product-card p{
+  color:#0d6efd;
+  font-size:20px;
+  font-weight:700;
+  margin-bottom:15px;
+}
+
+/* Background Section */
+.product-detail .bg-light{
+  background:#f8f9fb !important;
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+  .product-title{
+      font-size:1.6rem;
+  }
+
+  .product-price{
+      font-size:1.6rem;
+  }
+
+  .content-box{
+      padding:25px;
+  }
+
+  .product-detail section h3{
+      font-size:24px;
+  }
+
+}
+
+
+<!--Kontak-->
+
+.contact-item{
+
+  display:flex;
+
+  gap:20px;
+
+  align-items:flex-start;
+
+}
+
+.contact-item i{
+
+  width:55px;
+
+  height:55px;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  background:#0dcaf0;
+
+  color:white;
+
+  border-radius:50%;
+
+  font-size:22px;
+
+}
+
+.card{
+
+  border-radius:15px;
+
+}
+
+.form-control{
+
+  border-radius:10px;
+
+  padding:12px;
+
+}
+
+textarea{
+
+  resize:none;
+
+}
+
+.btn{
+
+  border-radius:10px;
+
+}
+
+<!--Company Profile-->
+.card{
+  border-radius:15px;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  transition:.3s;
+}
+
+section{
+  overflow:hidden;
+}
+
+.bg-info{
+  background:#5bc0de !important;
+}
+
+h2{
+  font-weight:700;
+}
+
+h3{
+  font-weight:600;
+}
+
+
+
+
+
+.privacy-item{
+  margin-bottom:25px;
+}
+
+.privacy-item h4{
+  font-weight:600;
+  color:#0d6efd;
+  margin-bottom:15px;
+}
+
+.privacy-item p{
+  color:#555;
+  line-height:1.8;
+  text-align:justify;
+}
+
+.card{
+  border-radius:15px;
+}
+
+hr{
+  margin:30px 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  .footer{
+    background:#1d1f27;
+}
+
+.footer-title{
+    font-weight:600;
+    margin-bottom:20px;
+    position:relative;
+}
+
+.footer-title::after{
+    content:"";
+    width:50px;
+    height:3px;
+    background:#0dcaf0;
+    display:block;
+    margin-top:8px;
+}
+
+.footer-link li{
+    margin-bottom:10px;
+}
+
+.footer-link a{
+    color:#d6d6d6;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-link a:hover{
+    color:#0dcaf0;
+    padding-left:5px;
+}
